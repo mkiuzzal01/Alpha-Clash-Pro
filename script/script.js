@@ -9,3 +9,14 @@ function removeClass(elementID){
     const remove = removeClass.classList.remove('hidden')
     return remove;
 }
+
+function randomAlphabet(){
+    const alphabet ='abcdefghijklmnopqrstuvwxyz';
+    const alphabetArray = alphabet.split('');
+    
+    const randomNumber = Math.random()*26;
+    const randomIndex = Math.round(randomNumber);
+    const randomAlphabet = alphabetArray[randomIndex];
+    return randomAlphabet;
+
+}
