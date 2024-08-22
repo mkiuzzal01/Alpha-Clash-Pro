@@ -20,3 +20,15 @@ function randomAlphabet(){
     return randomAlphabet;
 
 }
+function setBackgroundColor(elementID){
+    const getID = document.getElementById(elementID);
+    const setBackgroundColor = getID.classList.add('bg-orange-400');
+    return setBackgroundColor;
+}
+
+function removeBackgroundColor(elementID){
+    const getID = document.getElementById(elementID);
+    const removeBackgroundColor = getID.classList.remove('bg-orange-400');
+    return removeBackgroundColor;
+}
+
