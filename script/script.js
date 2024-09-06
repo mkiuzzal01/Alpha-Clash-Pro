@@ -32,3 +32,15 @@ function removeBackgroundColor(elementID){
     return removeBackgroundColor;
 }
 
+function getElementValue(value){
+    const element = document.getElementById(value);
+    const ElementValue = element.innerText;
+    const newValue = parseInt(ElementValue);
+    return newValue;
+}
+function setElementValue(element,value){
+    const setElementValue = document.getElementById(element);
+    setElementValue.innerText = value;
+}
+
+
