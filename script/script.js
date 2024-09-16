@@ -44,3 +44,19 @@ function setElementValue(element,value){
 }
 
 
+//open game interface
+function playNow(){
+//hide everything without playground
+  addClass('paly');
+  addClass('scoreBoard');
+
+//initial value before start game
+  setElementValue('life',5);
+  setElementValue('score',0);
+
+  removeClass('palyGround');
+//   gameLoop();
+
+
+}
+
