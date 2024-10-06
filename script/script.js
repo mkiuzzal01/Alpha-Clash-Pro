@@ -60,3 +60,11 @@ function playNow(){
 
 }
 
+//Play ground
+function gameLoop(){
+    const showElement = document.getElementById('showElement');
+    const show = showElement.innerText = randomAlphabet();
+    setBackgroundColor(show);
+   
+}
+
