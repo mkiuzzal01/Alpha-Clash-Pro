@@ -44,6 +44,19 @@ function setElementValue(element,value){
 }
 
 
+//those function actually working inside the game;
+function keyPress(event){
+    const gamerPressKey = event.key;
+
+    if(gamerPressKey === 'Enter'){
+        playNow();
+    }else if (gamerPressKey === 'Escape'){
+        gameOver();
+    }
+
+}
+document.addEventListener('keyup',keyPress);
+
 //open game interface
 function playNow(){
 //hide everything without playground
