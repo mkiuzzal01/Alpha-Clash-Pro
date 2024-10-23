@@ -54,6 +54,20 @@ function keyPress(event){
         gameOver();
     }
 
+    //expected Press key
+    const currentAlphabet = document.getElementById('showElement');
+    const TargetPressKey = currentAlphabet.innerText;
+    const expectedPressKey = TargetPressKey.toLocaleLowerCase();
+
+
+    if (gamerPressKey === expectedPressKey){
+        removeBackgroundColor(expectedPressKey);
+        gameLoop();
+        //score update
+        const setScore = getElementValue('score') + 1;
+        //show the score
+        setElementValue('score',setScore);
+    }
 }
 document.addEventListener('keyup',keyPress);
 
