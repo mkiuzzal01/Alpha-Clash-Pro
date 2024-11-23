@@ -67,8 +67,20 @@ function keyPress(event){
         const setScore = getElementValue('score') + 1;
         //show the score
         setElementValue('score',setScore);
+    }else{
+        //decrease life
+        const newLife = getElementValue('life') - 1;
+        //show current life
+        setElementValue('life',newLife);
+
+        if (newLife <= 0){
+            gameOver();
+        }
     }
+
+    
 }
+//Game running
 document.addEventListener('keyup',keyPress);
 
 //open game interface
