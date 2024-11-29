@@ -107,3 +107,13 @@ function gameLoop(){
    
 }
 
+//game over function
+function gameOver(){
+    addClass('palyGround');
+    removeClass('scoreBoard');
+
+    // show the total score
+    const totalScore = getElementValue('score');
+    console.log(totalScore);
+    setElementValue('total-Score',totalScore);
+}
